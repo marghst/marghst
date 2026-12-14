@@ -7,11 +7,3 @@ I'm a geographer working with **geospatial data**:
 
 ### Tools
 `Python` · `SQL` · `PostgreSQL/PostGIS` · `GeoPandas` · `pandas` · `GeoServer` · `QGIS` · `Git` · `GDAL`
-
-### Featured projects
-| Project | What it does |
-|---|---|
-| [osm_downloader](https://github.com/marghst/osm_downloader) | Python ETL: extracts OpenStreetMap data clipped to official Portuguese administrative boundaries (CAOP) and loads it into PostGIS |
-| [Dashboard_ICD](https://github.com/marghst/Dashboard_ICD) | Interactive Streamlit dashboard exploring data science applications in urban planning (Scopus API data) |
-| [Renewable Energy Communities](https://github.com/marghst/seminarioMCDCS) | Group project: viability of solar energy communities in Portugal, combining E-Redes consumption and solar irradiation data |
-| [Electricity consumption forecasting](https://github.com/marghst/TendenciasPrevisao_ConsumoEletrico) | Group project: ARIMA/SARIMAX and STL forecasting of municipal electricity consumption |
